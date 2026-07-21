@@ -1,0 +1,16 @@
+[project]
+name = "companion"
+version = "0.1.0"
+description = "Read-only Claude Agent SDK companion CLI with main-session awareness"
+requires-python = ">=3.10"
+dependencies = ["claude-agent-sdk>=0.2.0"]
+
+[project.scripts]
+companion = "companion.repl:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["companion"]
